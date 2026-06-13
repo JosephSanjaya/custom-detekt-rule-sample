@@ -1,0 +1,11 @@
+config:
+  validation: true
+  excludes: "sample-rules.*"
+
+build:
+  maxIssues: 0
+
+sample-rules:
+  active: true
+  BlankLineBeforeReturnRule:
+    active: true
